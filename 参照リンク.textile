@@ -1,7 +1,12 @@
-中国語サンプル紹介
+■中国語サンプル紹介
 完璧ではないが、参照になった。
 https://www.cnblogs.com/rongfengliang/p/11627307.html
 
-WechatのSubscribe 処理サンプル
+■WechatのSubscribe 処理サンプル
 https://zhuanlan.zhihu.com/p/88084763
+
+■Validate
+https://www.npmjs.com/package/asyncapi-validator
+
+
 
