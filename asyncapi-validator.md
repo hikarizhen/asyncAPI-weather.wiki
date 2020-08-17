@@ -1,12 +1,15 @@
 ■Validationを追加する。
 
 参照LINK：
+使えるツール：
+https://www.asyncapi.com/docs/tooling/#validators
 
 Lib
 https://www.npmjs.com/package/asyncapi-validator
 
 規則
 https://tools.ietf.org/html/draft-handrews-json-schema-validation-01
+
 
 ■実装
 
